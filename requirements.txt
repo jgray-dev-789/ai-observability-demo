@@ -1,0 +1,4 @@
+anthropic>=2.23.0
+opentelemetry-sdk>=1.46.2
+opentelemetry-exporter-otlp-proto-http>=1.46.2
+python-dotenv>=1.0

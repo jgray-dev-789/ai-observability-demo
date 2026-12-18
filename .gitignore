@@ -1,0 +1,4 @@
+.venv/
+.env
+.jaeger/
+__pycache__/
