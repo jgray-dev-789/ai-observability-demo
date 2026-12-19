@@ -24,6 +24,17 @@ invoke_agent support-bot            total tokens, cost (USD), outcome, chaos mod
 The `anthropic.messages.create` spans come from the Anthropic SDK's built-in tracing, so you don't
 need an instrumentation library. The rest are spans this app adds itself (see `demo/agent.py`).
 
+### In Jaeger
+
+A load run: each `invoke_agent` trace, with its span count and duration.
+
+![Jaeger search results listing support-agent-demo traces](docs/images/jaeger-trace-list.png)
+
+One trace opened in Jaeger's GenAI view: model, token counts (including cache reads) and the full
+conversation sent to Claude.
+
+![Jaeger trace detail for one invoke_agent request, GenAI view](docs/images/jaeger-trace-detail.png)
+
 ## Setup
 
 ```bash
